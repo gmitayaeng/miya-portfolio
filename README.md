@@ -1,2 +1,1 @@
-# miya-portfolio
-みやの個人サイト
+Miyaサイト v13。index.html はGitHub Pages用。preview_offline.html は画像・CSS・JSを全て内蔵した単体表示版。
